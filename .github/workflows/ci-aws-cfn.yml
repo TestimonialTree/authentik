@@ -26,7 +26,7 @@ jobs:
         uses: ./.github/actions/setup
       - uses: actions/setup-node@v4
         with:
-          node-version-file: lifecycle/aws/package.json
+          node-version: '22.24.0'
           cache: "npm"
           cache-dependency-path: lifecycle/aws/package-lock.json
       - working-directory: lifecycle/aws/
